@@ -1,0 +1,284 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO SECTION */
+#hero {
+    max-width: 100%;  /* biar full */
+    margin: 0;
+    height: 100vh; /* full layar */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 5%;
+    color: white;
+    background: url('BGHome.jpg') no-repeat center center/cover;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Overlay gelap biar teks terbaca */
+#hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 0;  /* pastikan ini lebih rendah */
+}
+
+
+/* isi teks */
+.hero-content {
+    position: relative; 
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.hero-content .btn {
+  background-color: #e62429;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-content .btn:hover {
+  background-color: #f9d71c;
+  color: #000;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+    padding-right: 2rem;
+    padding-top: 5rem;
+}
+
+.hero-image img {
+    max-width: 350px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    border-radius: 10px;
+}
+
+
+/* ===== BODY ===== */
+body {
+    background-color: #0d1b2a; /* dark blue base */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  position: fixed;      /* biar nempel di atas */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7); 
+  color: white;
+  padding: 0.5rem 2rem;
+  z-index: 1000;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #f9d71c; /* gold hover */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* teks kiri, logo kanan */
+  align-items: center;
+  background: rgba(0,0,0,0.7);
+  padding: 0.5rem 2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.nav-logo {
+  width: 50px; /* atur ukuran kecil */
+  height: 50px; /* biar persegi */
+  object-fit: cover;
+}
+
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+section h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #f9d71c; /* gold headings */
+    text-transform: uppercase;
+    border-bottom: 3px solid #e62429; /* Marvel red underline */
+    display: inline-block;
+    padding-bottom: 0.3rem;
+    margin-top: 4rem; /* space from navbar */
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #f9d71c; /* gold headings */
+  text-transform: uppercase;
+  border-bottom: 3px solid #e62429; /* Marvel red underline */
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  margin-top: 4rem; /* space from navbar */}
+
+section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #f9d71c;
+}
+
+section h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #f9d71c;
+    border-bottom: #e62429 2px solid;
+    display: inline-block;
+}
+
+
+/* ===== PROJECTS ===== */
+.project {
+  background-color: #1b263b; /* dark card bg */
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(230, 36, 41, 0.4);
+}
+
+.project h3 {
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+}
+
+.project img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.project a {
+  display: inline-block;
+  background-color: #e62429;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.project a:hover {
+  background-color: #f9d71c;
+  color: #000;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #121212;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f9d71c;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #e62429;
+}
+
+
+/* buat js */
+/* Scroll reveal */
+section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Navbar berubah saat scroll */
+header.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+  box-shadow: 0 2px 10px rgba(216, 10, 10, 0.5);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+
